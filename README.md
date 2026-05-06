@@ -22,8 +22,7 @@
 
 
 
-<img width="75" height="75" alt="ezgif com-webp-to-gif-converter (14)" src="https://github.com/user-attachments/assets/34617c39-e51b-439b-a685-5af8b3ae51ae" /> ᴮᵃᶜᵏ ᵗᵒ ᵐʸ ᵒʳⁱᵍⁱⁿᵃˡ ˢᵗʳᵃʷᵖᵃᵍᵉ <img width="75" height="75" alt="download" src="https://github.com/user-attachments/assets/3c883e49-69b0-4c61-90a2-f79cedc23ec3" />  ⋆｡°✩ @XD-DASK ⋆｡°✩ 
-｡･ﾟﾟ･　　             ･ﾟﾟ･｡
+<img width="75" height="75" alt="ezgif com-webp-to-gif-converter (14)" src="https://github.com/user-attachments/assets/34617c39-e51b-439b-a685-5af8b3ae51ae" /> ᴮᵃᶜᵏ ᵗᵒ ᵐʸ ᵒʳⁱᵍⁱⁿᵃˡ ˢᵗʳᵃʷᵖᵃᵍᵉ <img width="75" height="75" alt="download" src="https://github.com/user-attachments/assets/3c883e49-69b0-4c61-90a2-f79cedc23ec3" />  ⋆｡°✩ https://github.com/XD-DASK <img width="20" height="20" alt="ezgif com-webp-to-gif-converter (10)" src="https://github.com/user-attachments/assets/b7b87094-05da-42e8-9116-42ade968499d" /> ⋆｡°✩
 
 
 
