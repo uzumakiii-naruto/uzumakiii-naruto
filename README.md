@@ -40,16 +40,9 @@
 
 <img width="725" height="47" alt="ezgif com-webp-to-gif-converter (16)" src="https://github.com/user-attachments/assets/7506ffda-019a-4eb1-8865-b8e84a87a149" />
 
+come back later!!! Revamp expected soon!
 
-
-
-
-<img width="200" height="163" alt="ezgif com-webp-to-gif-converter (18)" src="https://github.com/user-attachments/assets/a4ab50af-1561-407d-88e6-91b9dcf63a46" /> <img width="240" height="180" alt="download (2)" src="https://github.com/user-attachments/assets/e04b29f1-3581-42af-8a0c-67f569ceb79d" />
-
-
-
-
-<img width="20" height="20" alt="image" src="https://github.com/user-attachments/assets/cb2ff057-6e54-4a4a-91e0-3325a2fbdf22" />            ‧͙⁺˚*･༓☾ ᴹʸ ˢᵃˢᵘᵏᵉ )‧͙⁺˚*･༓　;  ˚*･༓ https://github.com/Asphyxixate  <img width="20" height="20" alt="ezgif com-webp-to-gif-converter (17)" src="https://github.com/user-attachments/assets/85f0c681-1ace-4849-abee-cf2ac2dba5f8" />
+  ‧͙⁺˚*･༓☾ ᴹʸ ˢᵃˢᵘᵏᵉ )‧͙⁺˚*･༓　;  ˚*･༓ https://github.com/Asphyxixate  <img width="20" height="20" alt="ezgif com-webp-to-gif-converter (17)" src="https://github.com/user-attachments/assets/85f0c681-1ace-4849-abee-cf2ac2dba5f8" />
 
  
 
